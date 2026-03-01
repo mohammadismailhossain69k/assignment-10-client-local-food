@@ -1,4 +1,5 @@
 import React from 'react';
+import { toast } from 'react-toastify';
 
 const AddReview= () => {
 const handleSubmit = (e) => {
@@ -15,8 +16,9 @@ const handleSubmit = (e) => {
     description: form.description.value,
   };
 
+ 
 //very important amra akane mongodb te from ar data gola send koresi
-  fetch("http://localhost:3000/users", {
+  fetch("https://assignment-10-server-project.vercel.app/users", {
     method: "POST",
     headers: {
       "content-type": "application/json",
@@ -31,8 +33,6 @@ const handleSubmit = (e) => {
 
   //finished send kora
 };
-
-
   return (
     <div className="min-h-screen flex items-center justify-center p-4">
       <div className="w-full max-w-lg bg-white/20 backdrop-blur-lg rounded-2xl p-6 shadow-xl">
@@ -94,7 +94,7 @@ const handleSubmit = (e) => {
             className="w-full px-4 py-3 rounded-xl bg-white/30 text-white placeholder-white focus:outline-none"
           ></textarea>
 
-          <button 
+          <button
             type="submit"
             className="w-full py-3 mt-4 bg-blue-600 hover:bg-blue-700 rounded-xl text-white text-lg font-semibold transition"
           >

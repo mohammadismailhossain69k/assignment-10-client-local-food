@@ -19,11 +19,11 @@ const router = createBrowserRouter([
             {
                 index: true,
                 element:<Home/>,
-                loader: () => fetch("http://localhost:3000/foods"),
+                loader: () => fetch("https://assignment-10-server-project.vercel.app/foods"),
             },
             {
                 path: '/allreviews',
-                loader: ()=> fetch('http://localhost:3000/allreviews'),
+                loader: ()=> fetch('https://assignment-10-server-project.vercel.app/allreviews'),
                 element:<AllReviews/>,
             },
             //dynamic id 
@@ -51,7 +51,7 @@ const router = createBrowserRouter([
             //dynamic id and backend work
             {
                 path: '/foodDetails/:id',
-                loader: ({params}) => fetch(`http://localhost:3000/foods/${params.id}`),
+                loader: ({params}) => fetch(`https://assignment-10-server-project.vercel.app/foods/${params.id}`),
                 element:<FoodDetails/>,
             }
         ]

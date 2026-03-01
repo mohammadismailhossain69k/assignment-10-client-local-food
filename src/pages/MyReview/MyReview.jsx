@@ -8,14 +8,14 @@ const AllReviews = () => {
 
   // GET data
   useEffect(() => {
-    fetch("http://localhost:3000/users")
+    fetch("https://assignment-10-server-project.vercel.app/users")
       .then(res => res.json())
       .then(data => setReviews(data));
   }, []);
 
   // DELETE
   const handleDelete = (id) => {
-    fetch(`http://localhost:3000/users/${id}`, {
+    fetch(`https://assignment-10-server-project.vercel.app/users/${id}`, {
       method: "DELETE",
     })
       .then(res => res.json())
@@ -38,7 +38,7 @@ const AllReviews = () => {
       description: form.description.value,
     };
 
-    fetch(`http://localhost:3000/users/${selectedReview._id}`, {
+    fetch(`https://assignment-10-server-project.vercel.app/users/${selectedReview._id}`, {
       method: "PUT",
       headers: {
         "content-type": "application/json",
